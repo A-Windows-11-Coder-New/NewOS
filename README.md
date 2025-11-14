@@ -2,11 +2,14 @@
 
 the creater is me and my youtube channle is this: https://www.youtube.com/@AWindows11CoderNew
 
-this is in vertion bata 1.0.1
+it is in vertion bata 1.0.1
+it is made in c++
 
 WARING this can PERMANENTLY BREAK YOUR COMPUTER
 WARING this has MASSIVE FLASHING LIGHTS
 WARING this has VERY LOUD SOUNDS
+
+IMPORTANT INFOMATION it only works in 32 BIT OS AND SYSTEMS WHICH USE A BIOS
 
 this is NewOS a gdi malware in the gdi malware revivel pack which is a pack of malwares which will all have something unique about it
 I am hoping after a bit my malwares will get popular so people will get inspired and make more of them
